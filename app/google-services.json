@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "990872666371",
+    "project_id": "bill-buddies-68dd1",
+    "storage_bucket": "bill-buddies-68dd1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:990872666371:android:59c8a5f23e5f7bed6f6936",
+        "android_client_info": {
+          "package_name": "com.example.billbuddies"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCBeVocRWYpEMC0RTBS6ex4oO42kqrAqIU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
