@@ -1,3 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Billbuddies</string>
+    <string name="app_name">Bill Buddies</string>
+
+    <!-- Allgemein -->
+    <string name="save">Speichern</string>
+    <string name="cancel">Abbrechen</string>
+    <string name="add">Hinzufügen</string>
+    <string name="loading">Wird geladen …</string>
+    <string name="err_generic">Fehler: %1$s</string>
+
+    <!-- Login -->
+    <string name="start_slogan">Gemeinsame Ausgaben fair aufteilen</string>
+    <string name="register">Registrieren</string>
+    <string name="login">Login</string>
+    <string name="hint_email">E-Mail</string>
+    <string name="hint_username">Username</string>
+    <string name="helper_username">3–20 Zeichen: a–z, 0–9 und _</string>
+    <string name="hint_password">Passwort</string>
+    <string name="hint_password_repeat">Passwort wiederholen</string>
+    <string name="forgot_password">Passwort vergessen?</string>
+    <string name="link_to_register">Noch kein Konto? Hier registrieren</string>
+    <string name="link_to_login">Schon ein Konto? Hier einloggen</string>
+    <string name="msg_reset_sent">Mail wurde gesendet</string>
+    <string name="err_login_empty">Bitte E-Mail und Passwort eingeben</string>
+    <string name="err_email_invalid">Ungültige E-Mail-Adresse</string>
+    <string name="err_password_short">Passwort braucht mindestens 6 Zeichen</string>
+    <string name="err_password_mismatch">Passwörter stimmen nicht überein</string>
+    <string name="err_username_invalid">Username: 3–20 Zeichen aus a–z, 0–9 und _</string>
+    <string name="err_username_taken">Username ist schon vergeben</string>
+    <string name="err_login_failed">E-Mail oder Passwort falsch</string>
+
+    <!-- Navigation -->
+    <string name="nav_feed">Aktivität</string>
+    <string name="nav_logout">Abmelden</string>
+    <string name="logout_title">Abmelden?</string>
+
+    <!-- Startseite -->
+    <string name="home_title">Deine Gruppen</string>
+    <string name="home_total_label">Gesamtbilanz</string>
+    <string name="home_empty">Noch keine Gruppe – erstelle eine!</string>
+    <string name="create_group">Gruppe erstellen</string>
+    <string name="hint_group_name">Gruppenname</string>
+    <string name="members_label">Mitglieder per Username hinzufügen</string>
+    <string name="msg_group_created">Gruppe erstellt</string>
+    <string name="err_group_name_required">Bitte einen Gruppennamen eingeben</string>
+    <string name="err_user_not_found">User nicht gefunden</string>
+    <string name="err_already_member">Ist schon in der Gruppe</string>
+    <string name="balance_you_get">Du bekommst %1$s</string>
+    <string name="balance_you_owe">Du schuldest %1$s</string>
+    <string name="balance_settled">Ausgeglichen</string>
+    <plurals name="member_count">
+        <item quantity="one">%d Mitglied</item>
+        <item quantity="other">%d Mitglieder</item>
+    </plurals>
+
+    <!-- Mitglieder -->
+    <string name="members_title">Mitglieder</string>
+    <string name="members_add_label">Neues Mitglied hinzufügen</string>
+    <string name="msg_member_added">Mitglied hinzugefügt</string>
+    <string name="leave_group">Gruppe verlassen</string>
+    <string name="leave_title">Gruppe verlassen?</string>
+    <string name="leave_message">Du verlässt „%1$s“. Alte Ausgaben bleiben erhalten.</string>
+    <string name="leave_confirm">Verlassen</string>
+    <string name="msg_group_left">Du hast die Gruppe verlassen</string>
+    <string name="err_settle_first">Erst Schulden begleichen</string>
+
+    <!-- Gruppe -->
+    <string name="group_balances_header">Salden</string>
+    <string name="group_all_settled">Alle sind quitt</string>
+    <string name="group_expenses_header">Ausgaben</string>
+    <string name="group_no_expenses">Noch keine Ausgaben</string>
+    <string name="group_add_expense">Ausgabe hinzufügen</string>
+    <string name="group_settle_up">Schulden begleichen</string>
+    <string name="group_members">Mitglieder</string>
+    <string name="err_not_member">Du bist kein Mitglied dieser Gruppe</string>
+    <string name="expense_paid_by">%1$s hat bezahlt</string>
+    <string name="transfer_you_owe">Du schuldest %1$s %2$s</string>
+    <string name="transfer_owes_you">%1$s schuldet dir %2$s</string>
+    <string name="transfer_other">%1$s schuldet %2$s %3$s</string>
+
+    <!-- Ausgabe -->
+    <string name="add_expense_title">Ausgabe hinzufügen</string>
+    <string name="hint_amount">Betrag in €</string>
+    <string name="hint_title">Titel</string>
+    <string name="hint_value">Wert</string>
+    <string name="label_date">Datum</string>
+    <string name="label_category">Kategorie</string>
+    <string name="label_payer">Wer hat bezahlt?</string>
+    <string name="label_split">Aufteilung</string>
+    <string name="label_participants">Wer ist beteiligt?</string>
+    <string name="split_equal">Gleichmäßig</string>
+    <string name="split_amount">Individuell: Betrag</string>
+    <string name="split_percent">Individuell: Prozent</string>
+    <string name="split_shares">Individuell: Anteile</string>
+    <string name="split_hint_equal">Der Betrag wird gleichmäßig auf alle Angehakten verteilt.</string>
+    <string name="split_hint_amount">Beträge in € eintragen, die Summe muss den Gesamtbetrag ergeben.</string>
+    <string name="split_hint_percent">Prozente eintragen, die Summe muss 100 ergeben.</string>
+    <string name="split_hint_shares">Ganze Zahlen größer 0 eintragen, z. B. 2 und 1.</string>
+    <string name="err_amount_invalid">Betrag muss größer als 0 sein</string>
+    <string name="err_title_required">Bitte einen Titel eingeben</string>
+    <string name="err_no_participants">Mindestens ein Beteiligter nötig</string>
+    <string name="err_sum_mismatch">Summe stimmt nicht</string>
+    <string name="err_invalid_split">Ungültige Eingabe bei der Aufteilung</string>
+    <string name="msg_expense_saved">Ausgabe gespeichert</string>
+
+    <!-- Begleichen -->
+    <string name="settle_title">Schulden begleichen</string>
+    <string name="settle_no_debts">Du hast keine Schulden</string>
+    <string name="label_receiver">An wen zahlst du?</string>
+    <string name="settle_receiver_label">%1$s (%2$s)</string>
+    <string name="settle_hint">Geld bar oder per PayPal außerhalb der App zahlen. Hier wird nur festgehalten, dass gezahlt wurde.</string>
+    <string name="settle_save">Zahlung speichern</string>
+    <string name="err_invalid_amount">Ungültiger Betrag</string>
+    <string name="msg_payment_saved">Zahlung gespeichert</string>
+
+    <!-- Aktivität -->
+    <string name="feed_title">Aktivität</string>
+    <string name="feed_empty">Noch keine Aktivitäten</string>
+    <string name="feed_group_created">%1$s hat die Gruppe „%2$s“ erstellt</string>
+    <string name="feed_member_added">%1$s hat %2$s hinzugefügt</string>
+    <string name="feed_member_left">%1$s hat die Gruppe „%2$s“ verlassen</string>
+    <string name="feed_expense_added">%1$s hat „%2$s“ (%3$s) hinzugefügt</string>
+    <string name="feed_payment">%1$s hat %2$s %3$s gezahlt</string>
+
 </resources>
